@@ -1,36 +1,26 @@
 [
   {
-    "fixture": "Everton v Liverpool",
-    "date": "2026-11-29",
-    "time": "12:00"
+    "fixture": "Italy U17 v Tajikistan U17",
+    "date": "2026-11-30",
+    "time": "12:30"
   },
   {
-    "fixture": "Brighton & Hove Albion v Newcastle United",
-    "date": "2026-11-29",
-    "time": "14:05"
+    "fixture": "Lecce v Atalanta",
+    "date": "2026-11-30",
+    "time": "17:30"
   },
   {
-    "fixture": "Crystal Palace v Hull City",
-    "date": "2026-11-29",
-    "time": "14:05"
-  },
-  {
-    "fixture": "Fulham v AFC Bournemouth",
-    "date": "2026-11-29",
-    "time": "14:05"
-  },
-  {
-    "fixture": "Sunderland v Tottenham Hotspur",
-    "date": "2026-11-29",
-    "time": "14:05"
-  },
-  {
-    "fixture": "Arsenal v Manchester City",
-    "date": "2026-11-29",
-    "time": "16:30"
+    "fixture": "Cagliari v AC Milan",
+    "date": "2026-11-30",
+    "time": "19:45"
   },
   {
     "fixture": "Coventry City v Ipswich Town",
+    "date": "2026-12-01",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Inter Milan v Genoa",
     "date": "2026-12-01",
     "time": "20:00"
   },
@@ -55,6 +45,11 @@
     "time": "19:30"
   },
   {
+    "fixture": "Como v Cremonese",
+    "date": "2026-12-02",
+    "time": "20:00"
+  },
+  {
     "fixture": "AFC Bournemouth v Brighton & Hove Albion",
     "date": "2026-12-02",
     "time": "20:15"
@@ -75,9 +70,24 @@
     "time": "20:15"
   },
   {
+    "fixture": "Juventus v Sassuolo",
+    "date": "2026-12-03",
+    "time": "20:00"
+  },
+  {
     "fixture": "Tottenham Hotspur v Fulham",
     "date": "2026-12-03",
     "time": "20:00"
+  },
+  {
+    "fixture": "Pisa v Sampdoria",
+    "date": "2026-12-04",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Bologna v Roma",
+    "date": "2026-12-04",
+    "time": "19:45"
   },
   {
     "fixture": "Chelsea v Liverpool",
@@ -85,9 +95,24 @@
     "time": "12:30"
   },
   {
+    "fixture": "Padova v Vicenza",
+    "date": "2026-12-05",
+    "time": "16:15"
+  },
+  {
+    "fixture": "Frosinone v Inter Milan (joins match in progress)",
+    "date": "2026-12-05",
+    "time": "17:00"
+  },
+  {
     "fixture": "Nottingham Forest v Brighton & Hove Albion",
     "date": "2026-12-05",
     "time": "17:30"
+  },
+  {
+    "fixture": "Napoli v Lecce",
+    "date": "2026-12-05",
+    "time": "19:45"
   },
   {
     "fixture": "Brentford v Manchester City",
@@ -95,7 +120,17 @@
     "time": "20:00"
   },
   {
+    "fixture": "Genoa v Torino",
+    "date": "2026-12-06",
+    "time": "11:30"
+  },
+  {
     "fixture": "Everton v Fulham",
+    "date": "2026-12-06",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Lazio v Atalanta",
     "date": "2026-12-06",
     "time": "14:00"
   },
@@ -105,8 +140,33 @@
     "time": "14:00"
   },
   {
+    "fixture": "Verona v Palermo",
+    "date": "2026-12-06",
+    "time": "16:15"
+  },
+  {
     "fixture": "Tottenham Hotspur v Arsenal",
     "date": "2026-12-06",
     "time": "16:30"
+  },
+  {
+    "fixture": "Juventus v Udinese",
+    "date": "2026-12-06",
+    "time": "17:00"
+  },
+  {
+    "fixture": "AC Milan v Parma",
+    "date": "2026-12-06",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Venezia v Sassuolo",
+    "date": "2026-12-07",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Fiorentina v Cagliari",
+    "date": "2026-12-07",
+    "time": "19:45"
   }
 ]
