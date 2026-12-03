@@ -1,63 +1,8 @@
 [
   {
-    "fixture": "Coventry City v Ipswich Town",
-    "date": "2026-12-01",
-    "time": "20:00"
-  },
-  {
-    "fixture": "Inter Milan v Genoa",
-    "date": "2026-12-01",
-    "time": "20:00"
-  },
-  {
-    "fixture": "Chelsea v Crystal Palace",
-    "date": "2026-12-02",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Hull City v Nottingham Forest",
-    "date": "2026-12-02",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Liverpool v Sunderland",
-    "date": "2026-12-02",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Manchester City v Leeds United",
-    "date": "2026-12-02",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Como v Cremonese",
-    "date": "2026-12-02",
-    "time": "20:00"
-  },
-  {
-    "fixture": "AFC Bournemouth v Brighton & Hove Albion",
-    "date": "2026-12-02",
-    "time": "20:15"
-  },
-  {
-    "fixture": "Aston Villa v Everton",
-    "date": "2026-12-02",
-    "time": "20:15"
-  },
-  {
-    "fixture": "Brentford v Arsenal",
-    "date": "2026-12-02",
-    "time": "20:15"
-  },
-  {
-    "fixture": "Newcastle United v Manchester United",
-    "date": "2026-12-02",
-    "time": "20:15"
-  },
-  {
     "fixture": "Italy U17 v Belgium U17",
     "date": "2026-12-03",
-    "time": "16:00"
+    "time": "13:00"
   },
   {
     "fixture": "Juventus v Sassuolo",
@@ -217,6 +162,151 @@
   {
     "fixture": "Roma v Sporting CP",
     "date": "2026-12-08",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Real Betis v Como",
+    "date": "2026-12-09",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Slovan Bratislava v Shakhtar Donetsk",
+    "date": "2026-12-09",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Palermo v Cremonese",
+    "date": "2026-12-09",
+    "time": "19:00"
+  },
+  {
+    "fixture": "Arsenal v Real Madrid",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Borussia Dortmund v Inter Milan",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "LASK v Fenerbahce",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Liverpool v FC Porto",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "PSV Eindhoven v Atlético Madrid",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "RC Lens v Bodo/Glimt",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "VfB Stuttgart v Lille",
+    "date": "2026-12-09",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Anderlecht v Hoffenheim",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Ararat-Armenia v NEC Nijmegen",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "AZ Alkmaar v Sturm Graz",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Hapoel Be&#x27;er Sheva v Juventus",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Jagiellonia Bialystok v Crystal Palace",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Marseille v Celta Vigo",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Omonia Nicosia v Celtic",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Rennes v Dinamo Zagreb",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "Riga FC v Atalanta",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
+    "fixture": "AC Milan v Sunderland",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "AFC Bournemouth v Viktoria Plzen",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Bayer Leverkusen v Besiktas",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Benfica v OFI Crete",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Celje v Olympiakos",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Lech Poznań v Ferencváros",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Levski Sofia v Lillestrom",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Lyon v Union Saint-Gilloise",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "RB Salzburg v Sparta Prague",
+    "date": "2026-12-10",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Real Sociedad v Torreense",
+    "date": "2026-12-10",
     "time": "20:00"
   }
 ]
