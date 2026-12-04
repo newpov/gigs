@@ -1,20 +1,5 @@
 [
   {
-    "fixture": "Italy U17 v Belgium U17",
-    "date": "2026-12-03",
-    "time": "13:00"
-  },
-  {
-    "fixture": "Juventus v Sassuolo",
-    "date": "2026-12-03",
-    "time": "20:00"
-  },
-  {
-    "fixture": "Tottenham Hotspur v Fulham",
-    "date": "2026-12-03",
-    "time": "20:00"
-  },
-  {
     "fixture": "Pisa v Sampdoria",
     "date": "2026-12-04",
     "time": "19:30"
@@ -308,5 +293,10 @@
     "fixture": "Real Sociedad v Torreense",
     "date": "2026-12-10",
     "time": "20:00"
+  },
+  {
+    "fixture": "Udinese v Frosinone",
+    "date": "2026-12-11",
+    "time": "19:45"
   }
 ]
