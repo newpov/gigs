@@ -1,15 +1,5 @@
 [
   {
-    "fixture": "Pisa v Sampdoria",
-    "date": "2026-12-04",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Bologna v Roma",
-    "date": "2026-12-04",
-    "time": "19:45"
-  },
-  {
     "fixture": "Chelsea v Liverpool",
     "date": "2026-12-05",
     "time": "12:30"
@@ -78,6 +68,11 @@
     "fixture": "AC Milan v Parma",
     "date": "2026-12-06",
     "time": "19:45"
+  },
+  {
+    "fixture": "Italy U17 v Brazil U17",
+    "date": "2026-12-07",
+    "time": "14:00"
   },
   {
     "fixture": "Venezia v Sassuolo",
@@ -215,6 +210,11 @@
     "time": "17:45"
   },
   {
+    "fixture": "Celje v Olympiakos",
+    "date": "2026-12-10",
+    "time": "17:45"
+  },
+  {
     "fixture": "Hapoel Be&#x27;er Sheva v Juventus",
     "date": "2026-12-10",
     "time": "17:45"
@@ -265,11 +265,6 @@
     "time": "20:00"
   },
   {
-    "fixture": "Celje v Olympiakos",
-    "date": "2026-12-10",
-    "time": "20:00"
-  },
-  {
     "fixture": "Lech Poznań v Ferencváros",
     "date": "2026-12-10",
     "time": "20:00"
@@ -297,6 +292,36 @@
   {
     "fixture": "Udinese v Frosinone",
     "date": "2026-12-11",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Pisa v Ascoli",
+    "date": "2026-12-12",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Roma Women v Inter Milan Women",
+    "date": "2026-12-12",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Cesena v Palermo",
+    "date": "2026-12-12",
+    "time": "16:15"
+  },
+  {
+    "fixture": "Lecce v Sassuolo (joins match in progress)",
+    "date": "2026-12-12",
+    "time": "17:00"
+  },
+  {
+    "fixture": "Manchester City v Chelsea",
+    "date": "2026-12-12",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Como v Bologna",
+    "date": "2026-12-12",
     "time": "19:45"
   }
 ]
