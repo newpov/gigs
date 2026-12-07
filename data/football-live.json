@@ -1,45 +1,5 @@
 [
   {
-    "fixture": "Genoa v Torino",
-    "date": "2026-12-06",
-    "time": "11:30"
-  },
-  {
-    "fixture": "Everton v Fulham",
-    "date": "2026-12-06",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Lazio v Atalanta",
-    "date": "2026-12-06",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Newcastle United v Sunderland",
-    "date": "2026-12-06",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Verona v Palermo",
-    "date": "2026-12-06",
-    "time": "16:15"
-  },
-  {
-    "fixture": "Tottenham Hotspur v Arsenal",
-    "date": "2026-12-06",
-    "time": "16:30"
-  },
-  {
-    "fixture": "Juventus v Udinese",
-    "date": "2026-12-06",
-    "time": "17:00"
-  },
-  {
-    "fixture": "AC Milan v Parma",
-    "date": "2026-12-06",
-    "time": "19:45"
-  },
-  {
     "fixture": "Italy U17 v Brazil U17",
     "date": "2026-12-07",
     "time": "14:00"
@@ -343,5 +303,20 @@
     "fixture": "Napoli v AC Milan",
     "date": "2026-12-13",
     "time": "19:45"
+  },
+  {
+    "fixture": "Atalanta v Genoa",
+    "date": "2026-12-14",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Juventus v Monza",
+    "date": "2026-12-14",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Hull City v Tottenham Hotspur",
+    "date": "2026-12-14",
+    "time": "20:00"
   }
 ]
