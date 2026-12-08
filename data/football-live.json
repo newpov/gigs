@@ -1,20 +1,5 @@
 [
   {
-    "fixture": "Italy U17 v Brazil U17",
-    "date": "2026-12-07",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Venezia v Sassuolo",
-    "date": "2026-12-07",
-    "time": "17:30"
-  },
-  {
-    "fixture": "Fiorentina v Cagliari",
-    "date": "2026-12-07",
-    "time": "19:45"
-  },
-  {
     "fixture": "Benevento v Padova",
     "date": "2026-12-08",
     "time": "11:30"
@@ -125,6 +110,11 @@
     "time": "20:00"
   },
   {
+    "fixture": "France U17 v Italy U17",
+    "date": "2026-12-10",
+    "time": "16:00"
+  },
+  {
     "fixture": "Anderlecht v Hoffenheim",
     "date": "2026-12-10",
     "time": "17:45"
@@ -225,12 +215,12 @@
     "time": "19:45"
   },
   {
-    "fixture": "Pisa v Ascoli",
+    "fixture": "AC Milan Women v Fiorentina Women",
     "date": "2026-12-12",
-    "time": "14:00"
+    "time": "11:30"
   },
   {
-    "fixture": "Roma Women v Inter Milan Women",
+    "fixture": "Pisa v Ascoli",
     "date": "2026-12-12",
     "time": "14:00"
   },
@@ -317,6 +307,11 @@
   {
     "fixture": "Hull City v Tottenham Hotspur",
     "date": "2026-12-14",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Bologna v Palermo",
+    "date": "2026-12-15",
     "time": "20:00"
   }
 ]
