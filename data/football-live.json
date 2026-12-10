@@ -1,58 +1,8 @@
 [
   {
-    "fixture": "Real Betis v Como",
-    "date": "2026-12-09",
-    "time": "17:45"
-  },
-  {
-    "fixture": "Slovan Bratislava v Shakhtar Donetsk",
-    "date": "2026-12-09",
-    "time": "17:45"
-  },
-  {
-    "fixture": "Palermo v Cremonese",
-    "date": "2026-12-09",
-    "time": "19:00"
-  },
-  {
-    "fixture": "Arsenal v Real Madrid",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
-    "fixture": "Borussia Dortmund v Inter Milan",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
-    "fixture": "LASK v Fenerbahce",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
-    "fixture": "Liverpool v FC Porto",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
-    "fixture": "PSV Eindhoven v Atlético Madrid",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
-    "fixture": "RC Lens v Bodo/Glimt",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
-    "fixture": "VfB Stuttgart v Lille",
-    "date": "2026-12-09",
-    "time": "20:00"
-  },
-  {
     "fixture": "France U17 v Italy U17",
     "date": "2026-12-10",
-    "time": "16:00"
+    "time": "15:00"
   },
   {
     "fixture": "Anderlecht v Hoffenheim",
@@ -215,6 +165,11 @@
     "time": "14:00"
   },
   {
+    "fixture": "Spain U17 v Italy U17",
+    "date": "2026-12-13",
+    "time": "16:00"
+  },
+  {
     "fixture": "Coventry City v Aston Villa",
     "date": "2026-12-13",
     "time": "16:30"
@@ -267,6 +222,11 @@
   {
     "fixture": "Roma Women v Real Madrid Women",
     "date": "2026-12-16",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Atalanta v Mjällby",
+    "date": "2026-12-17",
     "time": "20:00"
   }
 ]
