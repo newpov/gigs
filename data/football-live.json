@@ -1,15 +1,5 @@
 [
   {
-    "fixture": "Udinese v Frosinone",
-    "date": "2026-12-11",
-    "time": "19:45"
-  },
-  {
-    "fixture": "AC Milan Women v Fiorentina Women",
-    "date": "2026-12-12",
-    "time": "11:30"
-  },
-  {
     "fixture": "Pisa v Ascoli",
     "date": "2026-12-12",
     "time": "14:00"
@@ -142,6 +132,31 @@
   {
     "fixture": "Lecce v Inter Milan",
     "date": "2026-12-18",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Brentford v Newcastle United",
+    "date": "2026-12-19",
+    "time": "12:30"
+  },
+  {
+    "fixture": "Benevento v Pisa",
+    "date": "2026-12-19",
+    "time": "14:00"
+  },
+  {
+    "fixture": "AC Milan v Como (joins match in progress)",
+    "date": "2026-12-19",
+    "time": "17:00"
+  },
+  {
+    "fixture": "Liverpool v Tottenham Hotspur",
+    "date": "2026-12-19",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Roma v Juventus",
+    "date": "2026-12-19",
     "time": "19:45"
   }
 ]
