@@ -1,35 +1,5 @@
 [
   {
-    "fixture": "Pisa v Ascoli",
-    "date": "2026-12-12",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Cesena v Palermo",
-    "date": "2026-12-12",
-    "time": "16:15"
-  },
-  {
-    "fixture": "Lecce v Sassuolo (joins match in progress)",
-    "date": "2026-12-12",
-    "time": "17:00"
-  },
-  {
-    "fixture": "Manchester City v Chelsea",
-    "date": "2026-12-12",
-    "time": "17:30"
-  },
-  {
-    "fixture": "Como v Bologna",
-    "date": "2026-12-12",
-    "time": "19:45"
-  },
-  {
-    "fixture": "Lazio v Roma",
-    "date": "2026-12-13",
-    "time": "11:30"
-  },
-  {
     "fixture": "Arsenal v AFC Bournemouth",
     "date": "2026-12-13",
     "time": "14:00"
@@ -157,6 +127,56 @@
   {
     "fixture": "Roma v Juventus",
     "date": "2026-12-19",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Fiorentina v Bologna",
+    "date": "2026-12-20",
+    "time": "11:30"
+  },
+  {
+    "fixture": "Brighton & Hove Albion v Ipswich Town",
+    "date": "2026-12-20",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Nottingham Forest v Everton",
+    "date": "2026-12-20",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Sunderland v Crystal Palace",
+    "date": "2026-12-20",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Torino v Cagliari",
+    "date": "2026-12-20",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Venezia v Monza",
+    "date": "2026-12-20",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Palermo v Entella",
+    "date": "2026-12-20",
+    "time": "16:15"
+  },
+  {
+    "fixture": "Arsenal v Manchester United",
+    "date": "2026-12-20",
+    "time": "16:30"
+  },
+  {
+    "fixture": "Genoa v Udinese",
+    "date": "2026-12-20",
+    "time": "17:00"
+  },
+  {
+    "fixture": "Atalanta v Napoli",
+    "date": "2026-12-20",
     "time": "19:45"
   }
 ]
