@@ -1,25 +1,5 @@
 [
   {
-    "fixture": "Atalanta v Genoa",
-    "date": "2026-12-14",
-    "time": "17:30"
-  },
-  {
-    "fixture": "Juventus v Monza",
-    "date": "2026-12-14",
-    "time": "19:45"
-  },
-  {
-    "fixture": "Hull City v Tottenham Hotspur",
-    "date": "2026-12-14",
-    "time": "20:00"
-  },
-  {
-    "fixture": "Bologna v Palermo",
-    "date": "2026-12-15",
-    "time": "20:00"
-  },
-  {
     "fixture": "Inter Milan Women v Arsenal Women",
     "date": "2026-12-16",
     "time": "20:00"
@@ -132,6 +112,11 @@
   {
     "fixture": "Chelsea v Aston Villa",
     "date": "2026-12-21",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Inter Milan v Lazio",
+    "date": "2026-12-22",
     "time": "20:00"
   }
 ]
