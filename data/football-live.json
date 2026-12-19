@@ -1,20 +1,5 @@
 [
   {
-    "fixture": "Frosinone v Lazio",
-    "date": "2026-12-18",
-    "time": "17:30"
-  },
-  {
-    "fixture": "Verona v Cremonese",
-    "date": "2026-12-18",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Lecce v Inter Milan",
-    "date": "2026-12-18",
-    "time": "19:45"
-  },
-  {
     "fixture": "Brentford v Newcastle United",
     "date": "2026-12-19",
     "time": "12:30"
@@ -97,6 +82,21 @@
   {
     "fixture": "Inter Milan v Lazio",
     "date": "2026-12-22",
+    "time": "20:00"
+  },
+  {
+    "fixture": "Aston Villa v Leeds United",
+    "date": "2026-12-26",
+    "time": "12:30"
+  },
+  {
+    "fixture": "Hull City v Liverpool",
+    "date": "2026-12-26",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Newcastle United v Manchester City",
+    "date": "2026-12-26",
     "time": "20:00"
   }
 ]
