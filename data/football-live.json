@@ -1,10 +1,5 @@
 [
   {
-    "fixture": "Inter Milan v Lazio",
-    "date": "2026-12-22",
-    "time": "20:00"
-  },
-  {
     "fixture": "Aston Villa v Leeds United",
     "date": "2026-12-26",
     "time": "12:30"
@@ -62,6 +57,41 @@
   {
     "fixture": "Everton v Manchester City",
     "date": "2026-12-29",
+    "time": "20:15"
+  },
+  {
+    "fixture": "Coventry City v Brentford",
+    "date": "2026-12-30",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Crystal Palace v AFC Bournemouth",
+    "date": "2026-12-30",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Fulham v Arsenal",
+    "date": "2026-12-30",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Manchester United v Sunderland",
+    "date": "2026-12-30",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Newcastle United v Nottingham Forest",
+    "date": "2026-12-30",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Aston Villa v Liverpool",
+    "date": "2026-12-30",
+    "time": "20:15"
+  },
+  {
+    "fixture": "Ipswich Town v Chelsea",
+    "date": "2026-12-30",
     "time": "20:15"
   }
 ]
