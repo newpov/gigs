@@ -98,5 +98,40 @@
     "fixture": "Leeds United v Everton",
     "date": "2027-01-01",
     "time": "20:00"
+  },
+  {
+    "fixture": "Cagliari v Genoa",
+    "date": "2027-01-02",
+    "time": "11:30"
+  },
+  {
+    "fixture": "Brighton & Hove Albion v Manchester United",
+    "date": "2027-01-02",
+    "time": "12:30"
+  },
+  {
+    "fixture": "Fiorentina v Lazio",
+    "date": "2027-01-02",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Torino v Venezia",
+    "date": "2027-01-02",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Roma v Frosinone",
+    "date": "2027-01-02",
+    "time": "17:00"
+  },
+  {
+    "fixture": "AFC Bournemouth v Aston Villa",
+    "date": "2027-01-02",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Monza v AC Milan",
+    "date": "2027-01-02",
+    "time": "19:45"
   }
 ]
