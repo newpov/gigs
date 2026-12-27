@@ -1,20 +1,5 @@
 [
   {
-    "fixture": "Aston Villa v Leeds United",
-    "date": "2026-12-26",
-    "time": "12:30"
-  },
-  {
-    "fixture": "Hull City v Liverpool",
-    "date": "2026-12-26",
-    "time": "17:30"
-  },
-  {
-    "fixture": "Newcastle United v Manchester City",
-    "date": "2026-12-26",
-    "time": "20:00"
-  },
-  {
     "fixture": "Modena v Palermo",
     "date": "2026-12-27",
     "time": "11:30"
@@ -132,6 +117,41 @@
   {
     "fixture": "Monza v AC Milan",
     "date": "2027-01-02",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Inter Milan v Sassuolo",
+    "date": "2027-01-03",
+    "time": "11:30"
+  },
+  {
+    "fixture": "Chelsea v Newcastle United",
+    "date": "2027-01-03",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Como v Lecce",
+    "date": "2027-01-03",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Udinese v Atalanta",
+    "date": "2027-01-03",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Manchester City v Tottenham Hotspur",
+    "date": "2027-01-03",
+    "time": "16:30"
+  },
+  {
+    "fixture": "Parma v Napoli",
+    "date": "2027-01-03",
+    "time": "17:00"
+  },
+  {
+    "fixture": "Bologna v Juventus",
+    "date": "2027-01-03",
     "time": "19:45"
   }
 ]
