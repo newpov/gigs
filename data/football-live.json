@@ -123,5 +123,45 @@
     "fixture": "Bologna v Juventus",
     "date": "2027-01-03",
     "time": "19:45"
+  },
+  {
+    "fixture": "Genoa v Monza",
+    "date": "2027-01-05",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Venezia v Roma",
+    "date": "2027-01-05",
+    "time": "17:30"
+  },
+  {
+    "fixture": "Arsenal v Brentford",
+    "date": "2027-01-05",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Brighton & Hove Albion v AFC Bournemouth",
+    "date": "2027-01-05",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Everton v Aston Villa",
+    "date": "2027-01-05",
+    "time": "19:30"
+  },
+  {
+    "fixture": "Nottingham Forest v Hull City",
+    "date": "2027-01-05",
+    "time": "19:30"
+  },
+  {
+    "fixture": "AC Milan v Fiorentina",
+    "date": "2027-01-05",
+    "time": "19:45"
+  },
+  {
+    "fixture": "Sunderland v Liverpool",
+    "date": "2027-01-05",
+    "time": "20:15"
   }
 ]
