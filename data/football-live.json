@@ -1,88 +1,13 @@
 [
   {
-    "fixture": "Hull City v Leeds United",
-    "date": "2026-12-29",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Tottenham Hotspur v Brighton & Hove Albion",
-    "date": "2026-12-29",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Everton v Manchester City",
-    "date": "2026-12-29",
-    "time": "20:15"
-  },
-  {
-    "fixture": "Coventry City v Brentford",
-    "date": "2026-12-30",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Crystal Palace v AFC Bournemouth",
-    "date": "2026-12-30",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Fulham v Arsenal",
-    "date": "2026-12-30",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Manchester United v Sunderland",
-    "date": "2026-12-30",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Newcastle United v Nottingham Forest",
-    "date": "2026-12-30",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Aston Villa v Liverpool",
-    "date": "2026-12-30",
-    "time": "20:15"
-  },
-  {
-    "fixture": "Ipswich Town v Chelsea",
-    "date": "2026-12-30",
-    "time": "20:15"
-  },
-  {
-    "fixture": "Leeds United v Everton",
-    "date": "2027-01-01",
-    "time": "20:00"
-  },
-  {
     "fixture": "Cagliari v Genoa",
     "date": "2027-01-02",
     "time": "11:30"
   },
   {
-    "fixture": "Brighton & Hove Albion v Manchester United",
-    "date": "2027-01-02",
-    "time": "12:30"
-  },
-  {
-    "fixture": "Fiorentina v Lazio",
-    "date": "2027-01-02",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Torino v Venezia",
-    "date": "2027-01-02",
-    "time": "14:00"
-  },
-  {
-    "fixture": "Roma v Frosinone",
+    "fixture": "Roma v Frosinone (joins match in progress)",
     "date": "2027-01-02",
     "time": "17:00"
-  },
-  {
-    "fixture": "AFC Bournemouth v Aston Villa",
-    "date": "2027-01-02",
-    "time": "17:30"
   },
   {
     "fixture": "Monza v AC Milan",
@@ -95,11 +20,6 @@
     "time": "11:30"
   },
   {
-    "fixture": "Chelsea v Newcastle United",
-    "date": "2027-01-03",
-    "time": "14:00"
-  },
-  {
     "fixture": "Como v Lecce",
     "date": "2027-01-03",
     "time": "14:00"
@@ -108,11 +28,6 @@
     "fixture": "Udinese v Atalanta",
     "date": "2027-01-03",
     "time": "14:00"
-  },
-  {
-    "fixture": "Manchester City v Tottenham Hotspur",
-    "date": "2027-01-03",
-    "time": "16:30"
   },
   {
     "fixture": "Parma v Napoli",
@@ -135,33 +50,33 @@
     "time": "17:30"
   },
   {
-    "fixture": "Arsenal v Brentford",
-    "date": "2027-01-05",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Brighton & Hove Albion v AFC Bournemouth",
-    "date": "2027-01-05",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Everton v Aston Villa",
-    "date": "2027-01-05",
-    "time": "19:30"
-  },
-  {
-    "fixture": "Nottingham Forest v Hull City",
-    "date": "2027-01-05",
-    "time": "19:30"
-  },
-  {
     "fixture": "AC Milan v Fiorentina",
     "date": "2027-01-05",
     "time": "19:45"
   },
   {
-    "fixture": "Sunderland v Liverpool",
-    "date": "2027-01-05",
-    "time": "20:15"
+    "fixture": "Juventus v Torino",
+    "date": "2027-01-06",
+    "time": "11:30"
+  },
+  {
+    "fixture": "Frosinone v Bologna",
+    "date": "2027-01-06",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Lecce v Parma",
+    "date": "2027-01-06",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Atalanta v Como",
+    "date": "2027-01-06",
+    "time": "17:00"
+  },
+  {
+    "fixture": "Lazio v Inter Milan",
+    "date": "2027-01-06",
+    "time": "19:45"
   }
 ]
