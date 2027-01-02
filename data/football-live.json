@@ -1,10 +1,5 @@
 [
   {
-    "fixture": "Leeds United v Everton",
-    "date": "2027-01-01",
-    "time": "20:00"
-  },
-  {
     "fixture": "Cagliari v Genoa",
     "date": "2027-01-02",
     "time": "11:30"
@@ -163,5 +158,25 @@
     "fixture": "Manchester United v Newcastle United",
     "date": "2027-01-07",
     "time": "20:00"
+  },
+  {
+    "fixture": "Cesena v Modena",
+    "date": "2027-01-09",
+    "time": "14:00"
+  },
+  {
+    "fixture": "Palermo v Empoli",
+    "date": "2027-01-09",
+    "time": "16:15"
+  },
+  {
+    "fixture": "Roma v AC Milan (joins match in progress)",
+    "date": "2027-01-09",
+    "time": "17:00"
+  },
+  {
+    "fixture": "Bologna v Genoa",
+    "date": "2027-01-09",
+    "time": "19:45"
   }
 ]
